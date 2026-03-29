@@ -1,0 +1,13 @@
+Debug/
+Release/
+*.VC.db
+*.VC.opendb
+*.suo
+*.sln.ecd
+__pycache__/
+*.pyc
+Visual Studio/**/Release/
+Visual Studio/**/Debug/
+Visual Studio/**/x64/
+compiled/Linux/
+compiled/MacOS/
