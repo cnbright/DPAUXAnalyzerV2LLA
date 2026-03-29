@@ -15,6 +15,12 @@
 - 可直接配合事务级 HLA 使用
 - Windows 编译产物为 `DisplayPortAUXAnalyzerV2.dll`
 
+配套的高级分析器仓库：
+
+- [cnbright/DPAUXAnalyzerHLA](https://github.com/cnbright/DPAUXAnalyzerHLA)
+
+建议将本仓库生成的 LLA 与上面的 HLA 配合使用，以获得事务级 DisplayPort AUX 解析结果。
+
 ### 仓库内容
 
 - `source/`
@@ -30,7 +36,7 @@
 - `compiled/x64/DisplayPortAUXAnalyzerV2.dll`
   - 已编译的 Windows x64 产物
 
-### FrameV2 输出契约
+### FrameV2 输出格式
 
 - `sync`
   - `sync_count`
@@ -130,6 +136,12 @@ Compared with the original V1 repository:
 - It is intended to work directly with transaction-level HLAs
 - The Windows build artifact is `DisplayPortAUXAnalyzerV2.dll`
 
+Companion HLA repository:
+
+- [cnbright/DPAUXAnalyzerHLA](https://github.com/cnbright/DPAUXAnalyzerHLA)
+
+It is recommended to use the LLA from this repository together with the HLA above for transaction-level DisplayPort AUX decoding.
+
 ### Repository Contents
 
 - `source/`
@@ -145,7 +157,7 @@ Compared with the original V1 repository:
 - `compiled/x64/DisplayPortAUXAnalyzerV2.dll`
   - Prebuilt Windows x64 binary
 
-### FrameV2 Contract
+### FrameV2 Output Format
 
 - `sync`
   - `sync_count`
